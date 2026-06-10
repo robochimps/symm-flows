@@ -1,6 +1,6 @@
 # symm-flows
 
-This repository implements symmetry-aware invertible residual networks (iResNets) for calculating vibrational spectra of molecules, as described in the associated publication.
+This repository implements symmetry-aware invertible residual networks (iResNets) for calculating vibrational spectra of molecules, as described in the associated publication **"Adaptive Vibrational Coordinates via Symmetry-Aware Normalizing Flows"**  *J. Chem. Theory Comput.*  (2026) [https://doi.org/10.1021/acs.jctc.6c00224](https://pubs.acs.org/doi/10.1021/acs.jctc.6c00224)
 
 ## Installation
 
