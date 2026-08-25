@@ -47,21 +47,24 @@ Both scripts produce results using a standard iResNet and a symmetry-aware iResN
 
 If you use this code in your research, please cite:
 
->  E. Vogt and Á. F. Corral, Symmtery-aware normalizing flows for computing
->  vibrational spectra of molecules (submitted). arXiv: eprint:
->  xxx.yyy (2026)
->  [DOI:10.48550/XXX](https://doi.org/10.48550/XXX)
+>  E. Vogt and Á. F. Corral, Adaptive Vibrational Coordinates via Symmetry-Aware Normalizing Flows,
+>  J. Chem. Theory Comput., 22 (12), 6137–6149, 2026.
+>  [DOI:10.1021/acs.jctc.6c00224](https://doi.org/10.1021/acs.jctc.6c00224)
 
 ```bibtex
-@Misc{Vogt:arXivXXX:YYY,
-  title        = {Symmtery-aware normalizing flows for computing
->  vibrational spectra of molecules},
-  author       = {Vogt, Emil and Corral Fernández, Álvaro and Saleh, Yahya},
-  year         = 2026,
-  archivePrefix= {arXiv},
-  eprint       = {XXX.YYYYY},
-  primaryClass = {phys-chem},
-  howpublished = {preprint},
+@article{Vogt:jctc:2026,
+    author = {Vogt, Emil and Fernández Corral, Álvaro and Saleh, Yahya},
+    title = {Adaptive Vibrational
+Coordinates via Symmetry-Aware Normalizing Flows},
+    journal = {Journal of Chemical Theory and Computation},
+    volume = {22},
+    number = {12},
+    pages = {6137-6149},
+    year = {2026},
+    issn = {1549-9618},
+    doi = {10.1021/acs.jctc.6c00224},
+    url = {https://doi.org/10.1021/acs.jctc.6c00224},
+    eprint = {https://pubs.acs.org/jctcce/article-pdf/22/12/6137/65190169/acs.jctc.6c00224.pdf},
 }
 ```
 
